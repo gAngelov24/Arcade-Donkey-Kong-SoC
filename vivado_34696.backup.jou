@@ -1,0 +1,293 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Dec 11 18:17:34 2025
+# Process ID: 34696
+# Current directory: C:/Users/mason/AppData/Roaming/Xilinx/Vivado
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent31612
+# Log file: C:/Users/mason/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file: C:/Users/mason/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On: MHH-Zenbook, OS: Windows, CPU Frequency: 3686 MHz, CPU Physical cores: 16, Host memory: 33677 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.xpr
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+import_files -norecurse {C:/Users/mason/IMAGE_TO_COE/bg_100m/bg_100m_example.sv C:/Users/mason/IMAGE_TO_COE/bg_100m/bg_100m_palette.sv}
+export_ip_user_files -of_objects  [get_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/level_rom/level_rom.xci] -no_script -reset -force -quiet
+remove_files  -fileset level_rom C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/level_rom/level_rom.xci
+export_ip_user_files -of_objects  [get_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/level/level_palette.sv] -no_script -reset -force -quiet
+remove_files  C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/level/level_palette.sv
+export_ip_user_files -of_objects  [get_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/level/level_example.sv] -no_script -reset -force -quiet
+remove_files  C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/level/level_example.sv
+reset_run synth_1
+launch_runs impl_1 -jobs 8
+wait_on_run impl_1
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name bg_100m_rom
+set_property -dict [list \
+  CONFIG.Coe_File {C:/Users/mason/IMAGE_TO_COE/bg_100m/bg_100m.COE} \
+  CONFIG.Component_Name {bg_100m_rom} \
+  CONFIG.Enable_A {Always_Enabled} \
+  CONFIG.Load_Init_File {true} \
+  CONFIG.Write_Depth_A {57344} \
+  CONFIG.Write_Width_A {4} \
+] [get_ips bg_100m_rom]
+generate_target {instantiation_template} [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci]
+generate_target all [get_files  c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci]
+catch { config_ip_cache -export [get_ips -all bg_100m_rom] }
+export_ip_user_files -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci]
+launch_runs bg_100m_rom_synth_1 -jobs 8
+wait_on_run bg_100m_rom_synth_1
+export_simulation -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci] -directory C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files -ipstatic_source_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/modelsim} {questa=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/questa} {riviera=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/riviera} {activehdl=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/sprites_100m.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/sprites_100m.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/background_sprites_100m.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/background_sprites_100m.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/donkey_kong_100m.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/donkey_kong_100m.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/pauline_100m.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/pauline_100m.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/jumpman_anim_100m.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/jumpman_anim_100m.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/dk_100m_floor.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/dk_100m_floor.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/dk_100m_ladders.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/dk_100m_ladders.sv
+import_files -norecurse {C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m_example.sv C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m_palette.sv}
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name stack_100m
+set_property -dict [list \
+  CONFIG.Coe_File {C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m.COE} \
+  CONFIG.Component_Name {stack_100m} \
+  CONFIG.Enable_A {Always_Enabled} \
+  CONFIG.Load_Init_File {true} \
+  CONFIG.Write_Depth_A {26460} \
+  CONFIG.Write_Width_A {3} \
+] [get_ips stack_100m]
+generate_target {instantiation_template} [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m/stack_100m.xci]
+generate_target all [get_files  c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m/stack_100m.xci]
+catch { config_ip_cache -export [get_ips -all stack_100m] }
+export_ip_user_files -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m/stack_100m.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m/stack_100m.xci]
+launch_runs stack_100m_synth_1 -jobs 8
+wait_on_run stack_100m_synth_1
+export_simulation -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m/stack_100m.xci] -directory C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files -ipstatic_source_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/modelsim} {questa=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/questa} {riviera=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/riviera} {activehdl=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+export_ip_user_files -of_objects  [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m/stack_100m.xci] -no_script -reset -force -quiet
+remove_files  -fileset stack_100m c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m/stack_100m.xci
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name stack_100m_rom
+set_property -dict [list \
+  CONFIG.Coe_File {C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m.COE} \
+  CONFIG.Component_Name {stack_100m_rom} \
+  CONFIG.Enable_A {Always_Enabled} \
+  CONFIG.Load_Init_File {true} \
+  CONFIG.Write_Depth_A {26460} \
+  CONFIG.Write_Width_A {3} \
+] [get_ips stack_100m_rom]
+generate_target {instantiation_template} [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom/stack_100m_rom.xci]
+generate_target all [get_files  c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom/stack_100m_rom.xci]
+catch { config_ip_cache -export [get_ips -all stack_100m_rom] }
+export_ip_user_files -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom/stack_100m_rom.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom/stack_100m_rom.xci]
+export_simulation -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom/stack_100m_rom.xci] -directory C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files -ipstatic_source_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/modelsim} {questa=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/questa} {riviera=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/riviera} {activehdl=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+launch_runs impl_1 -jobs 8
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+export_ip_user_files -of_objects  [get_files C:/Users/mason/IMAGE_TO_COE/Image_to_COE/level/level.COE] -no_script -reset -force -quiet
+remove_files  C:/Users/mason/IMAGE_TO_COE/Image_to_COE/level/level.COE
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+export_ip_user_files -of_objects  [get_files C:/Users/mason/IMAGE_TO_COE/climb/climb.COE] -no_script -reset -force -quiet
+remove_files  C:/Users/mason/IMAGE_TO_COE/climb/climb.COE
+export_ip_user_files -of_objects  [get_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/climb_rom/climb_rom.xci] -no_script -reset -force -quiet
+remove_files  -fileset climb_rom C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/climb_rom/climb_rom.xci
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+export_ip_user_files -of_objects  [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom/stack_100m_rom.xci] -no_script -reset -force -quiet
+remove_files  c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom/stack_100m_rom.xci
+import_files -force -norecurse {C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m_example.sv C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m_palette.sv}
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name stack_100m_rom
+set_property -dict [list \
+  CONFIG.Coe_File {C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m.COE} \
+  CONFIG.Component_Name {stack_100m_rom} \
+  CONFIG.Enable_A {Always_Enabled} \
+  CONFIG.Load_Init_File {true} \
+  CONFIG.Read_Width_A {2} \
+  CONFIG.Write_Depth_A {26460} \
+  CONFIG.Write_Width_A {2} \
+] [get_ips stack_100m_rom]
+generate_target {instantiation_template} [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_1/stack_100m_rom.xci]
+generate_target all [get_files  c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_1/stack_100m_rom.xci]
+catch { config_ip_cache -export [get_ips -all stack_100m_rom] }
+export_ip_user_files -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_1/stack_100m_rom.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_1/stack_100m_rom.xci]
+launch_runs stack_100m_rom_synth_1 -jobs 8
+wait_on_run stack_100m_rom_synth_1
+export_simulation -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_1/stack_100m_rom.xci] -directory C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files -ipstatic_source_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/modelsim} {questa=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/questa} {riviera=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/riviera} {activehdl=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+export_ip_user_files -of_objects  [get_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/climb/climb_example.sv] -no_script -reset -force -quiet
+remove_files  C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/climb/climb_example.sv
+export_ip_user_files -of_objects  [get_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/climb/climb_palette.sv] -no_script -reset -force -quiet
+remove_files  C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/climb/climb_palette.sv
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+export_ip_user_files -of_objects  [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_1/stack_100m_rom.xci] -no_script -reset -force -quiet
+remove_files  -fileset stack_100m_rom c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_1/stack_100m_rom.xci
+import_files -force -norecurse {C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m_example.sv C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m_palette.sv}
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name stack_100m_rom
+set_property -dict [list \
+  CONFIG.Coe_File {C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m.COE} \
+  CONFIG.Component_Name {stack_100m_rom} \
+  CONFIG.Enable_A {Always_Enabled} \
+  CONFIG.Load_Init_File {true} \
+  CONFIG.Write_Depth_A {28296} \
+  CONFIG.Write_Width_A {2} \
+] [get_ips stack_100m_rom]
+generate_target {instantiation_template} [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci]
+generate_target all [get_files  c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci]
+catch { config_ip_cache -export [get_ips -all stack_100m_rom] }
+export_ip_user_files -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci]
+launch_runs stack_100m_rom_synth_1 -jobs 8
+wait_on_run stack_100m_rom_synth_1
+export_simulation -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci] -directory C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files -ipstatic_source_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/modelsim} {questa=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/questa} {riviera=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/riviera} {activehdl=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+export_ip_user_files -of_objects  [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci] -no_script -reset -force -quiet
+remove_files  -fileset stack_100m_rom c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci
+file delete -force c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2
+file delete -force c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.gen/sources_1/ip/stack_100m_rom_2
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+import_files -force -norecurse {C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m_example.sv C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m_palette.sv}
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name stack_100m_rom
+set_property -dict [list \
+  CONFIG.Coe_File {C:/Users/mason/IMAGE_TO_COE/stack_100m/stack_100m.COE} \
+  CONFIG.Component_Name {stack_100m_rom} \
+  CONFIG.Enable_A {Always_Enabled} \
+  CONFIG.Load_Init_File {true} \
+  CONFIG.Write_Depth_A {28296} \
+  CONFIG.Write_Width_A {2} \
+] [get_ips stack_100m_rom]
+generate_target {instantiation_template} [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci]
+generate_target all [get_files  c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci]
+catch { config_ip_cache -export [get_ips -all stack_100m_rom] }
+export_ip_user_files -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci]
+export_simulation -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci] -directory C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files -ipstatic_source_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/modelsim} {questa=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/questa} {riviera=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/riviera} {activehdl=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+import_files -force -norecurse {C:/Users/mason/IMAGE_TO_COE/bg_100m/bg_100m_example.sv C:/Users/mason/IMAGE_TO_COE/bg_100m/bg_100m_palette.sv}
+export_ip_user_files -of_objects  [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci] -no_script -reset -force -quiet
+remove_files  -fileset bg_100m_rom c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci
+file delete -force c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom
+file delete -force c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.gen/sources_1/ip/bg_100m_rom
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name bg_100m_rom
+set_property -dict [list \
+  CONFIG.Coe_File {C:/Users/mason/IMAGE_TO_COE/bg_100m/bg_100m.COE} \
+  CONFIG.Component_Name {bg_100m_rom} \
+  CONFIG.Enable_A {Always_Enabled} \
+  CONFIG.Load_Init_File {true} \
+  CONFIG.Write_Depth_A {57344} \
+  CONFIG.Write_Width_A {3} \
+] [get_ips bg_100m_rom]
+generate_target {instantiation_template} [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci]
+generate_target all [get_files  c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci]
+catch { config_ip_cache -export [get_ips -all bg_100m_rom] }
+export_ip_user_files -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci]
+launch_runs bg_100m_rom_synth_1 -jobs 8
+wait_on_run bg_100m_rom_synth_1
+export_simulation -of_objects [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/bg_100m_rom/bg_100m_rom.xci] -directory C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files -ipstatic_source_dir C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/modelsim} {questa=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/questa} {riviera=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/riviera} {activehdl=C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+export_ip_user_files -of_objects  [get_files c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci] -no_script -reset -force -quiet
+remove_files  c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2/stack_100m_rom.xci
+file delete -force c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/ip/stack_100m_rom_2
+file delete -force c:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.gen/sources_1/ip/stack_100m_rom_2
+export_ip_user_files -of_objects  [get_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/stack_100m/stack_100m_example.sv] -no_script -reset -force -quiet
+remove_files  C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/stack_100m/stack_100m_example.sv
+file delete -force C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/stack_100m/stack_100m_example.sv
+export_ip_user_files -of_objects  [get_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/stack_100m/stack_100m_palette.sv] -no_script -reset -force -quiet
+remove_files  C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/stack_100m/stack_100m_palette.sv
+file delete -force C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/imports/stack_100m/stack_100m_palette.sv
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/buttons_100m.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/buttons_100m.sv
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/lab6_xsa.xsa
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_sprite_core.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_sprite_core.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_sprite.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_sprite.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_physics.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_physics.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_fsm.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_fsm.sv
+close [ open C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_patrol_100m.sv w ]
+add_files C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_lab6/ece385_lab6.srcs/sources_1/new/fire_patrol_100m.sv
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+archive_project C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_fp12-12.xpr.zip -temp_dir C:/Users/mason/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-34696-MHH-Zenbook -force -include_local_ip_cache -include_config_settings
+archive_project C:/Users/mason/ece385_final_project/oct2025_lab6.xpr/ece385_fpFIN.xpr.zip -temp_dir C:/Users/mason/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-34696-MHH-Zenbook -force -include_local_ip_cache -include_config_settings
